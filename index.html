@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorando o Universo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Canvas do Fundo Estrelado Animado -->
+  <canvas id="canvas-estrelas"></canvas>
+
+  <!-- Container Principal -->
+  <div class="espaco">
+
+    <!-- Cabeçalho e Navegação entre Categorias -->
+    <header class="topo">
+      <h1>-Explorando o Universo-</h1>
+      <p class="subtitulo">Explorando os planetas, luas, estrelas e o cosmos!!!</p>
+
+      <nav class="nav-abas" aria-label="Categorias do site">
+        <button class="aba-btn ativa" data-aba="inicio">Início</button>
+        <button class="aba-btn" data-aba="planetas">Planetas</button>
+        <button class="aba-btn" data-aba="luas">Luas</button>
+        <button class="aba-btn" data-aba="estrelas">Estrelas</button>
+        <button class="aba-btn" data-aba="fenomenos">Fenômenos &amp; Cosmos</button>
+        <button class="aba-btn" data-aba="exploracao">Exploração Espacial</button>
+        <button class="aba-btn" data-aba="referencias">Referências</button>
+      </nav>
+    </header>
+
+    <!-- ==========================================
+         ABA 1: INÍCIO
+         ========================================== -->
+    <main id="aba-inicio" class="conteudo-aba ativa">
+      <section class="card">
+        <h2>Bem-vindo ao Universo</h2>
+        <p>Existem muitos planetas incríveis!! Incluindo o nosso! Use as abas acima ou os atalhos abaixo para navegar entre as categorias do site.</p>
+
+        <div class="grade-atalhos">
+          <div class="atalho-box">
+            <h3>Planetas</h3>
+            <ol>
+              <li><a href="#sol" data-ir-aba="planetas">Sol (Estrela Central)</a></li>
+              <li><a href="#mercurio" data-ir-aba="planetas">Mercúrio</a></li>
+              <li><a href="#venus" data-ir-aba="planetas">Vênus</a></li>
+              <li><a href="#terra" data-ir-aba="planetas">Terra</a></li>
+              <li><a href="#marte" data-ir-aba="planetas">Marte</a></li>
+              <li><a href="#jupiter" data-ir-aba="planetas">Júpiter</a></li>
+              <li><a href="#saturno" data-ir-aba="planetas">Saturno</a></li>
+              <li><a href="#urano" data-ir-aba="planetas">Urano</a></li>
+              <li><a href="#netuno" data-ir-aba="planetas">Netuno</a></li>
+            </ol>
+          </div>
+
+          <div class="atalho-box">
+            <h3>Principais Luas</h3>
+            <ul>
+              <li><a href="#ganimedes" data-ir-aba="luas">Ganimedes</a></li>
+              <li><a href="#tita" data-ir-aba="luas">Titã</a></li>
+              <li><a href="#calisto" data-ir-aba="luas">Calisto</a></li>
+              <li><a href="#io" data-ir-aba="luas">Io</a></li>
+              <li><a href="#lua" data-ir-aba="luas">Lua da Terra</a></li>
+              <li><a href="#europa" data-ir-aba="luas">Europa</a></li>
+              <li><a href="#tritao" data-ir-aba="luas">Tritão</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Outras Categorias para Explorar</h2>
+        <p>Descubra mais conteúdos além do Sistema Solar:</p>
+        <ul class="lista-destaque">
+          <li><strong>Estrelas:</strong> Conheça tipos de estrelas, o ciclo estelar e as <strong>Três Marias</strong> (Mintaka, Alnilam e Alnitak).</li>
+          <li><strong>Fenômenos &amp; Cosmos:</strong> Buracos negros, nebulosas, galáxias, exoplanetas, supernovas e matéria/energia escura.</li>
+          <li><strong>Exploração Espacial:</strong> Missões Apollo, telescópios espaciais, sondas Voyager, rovers em Marte e a ISS.</li>
+          <li><strong>Referências:</strong> Fontes científicas e educacionais utilizadas no site.</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ==========================================
+         ABA 2: PLANETAS
+         ========================================== -->
+    <section id="aba-planetas" class="conteudo-aba">
+      <section class="card" id="sol">
+        <h2>O Sol</h2>
+        <p>O <strong>Sol</strong> é a estrela no centro do nosso sistema solar. Sua gravidade mantém o sistema solar unido, mantendo tudo — dos maiores planetas aos menores fragmentos de detritos — em sua órbita.</p>
+        <div class="tags-info">
+          <span>Tipo: Estrela anã amarela (G2V)</span>
+          <span>Temperatura superficial: ~5.500 °C</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREN82gDXGz8bnFDn2dDligaNIPI07kEhfZq5sbhrvdCQ&s=10" alt="Sol">
+      </section>
+
+      <section class="card" id="mercurio">
+        <h2>Mercúrio</h2>
+        <p><strong>Mercúrio</strong> é considerado o menor planeta do Sistema Solar desde o rebaixamento de Plutão a planeta anão. A proximidade de Mercúrio com o Sol (é o planeta mais próximo dessa estrela) torna o desenvolvimento da vida nesse planeta bastante difícil, pois há altas e baixas temperaturas, instabilidades climáticas, atmosfera fraca e uma superfície escura, talvez devido à presença de grafite ou mesmo pelas altas temperaturas, que "carbonizam" as paisagens.</p>
+        <div class="tags-info">
+          <span>Posição: 1º a partir do Sol</span>
+          <span>Luas: 0</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ8W_G1SfgEx_qnohJP5vY44zybuhOasWG0LD5nESEHQ&s=10" alt="Mercúrio">
+      </section>
+
+      <section class="card" id="venus">
+        <h2>Vênus</h2>
+        <p><strong>Vênus</strong> é o segundo planeta a partir do Sol, sendo o mais quente de todo o Sistema Solar. Sua estrutura rochosa se assemelha à da Terra, com camada superficial de rochas, manto e núcleo. A atmosfera de Vênus é composta principalmente por dióxido de carbono, gás responsável por manter as temperaturas desse planeta elevadas. Na superfície, as médias são de 475 °C e não se alteram no decorrer do dia ou do ano.</p>
+        <div class="tags-info">
+          <span>Posição: 2º a partir do Sol</span>
+          <span>Temperatura média: ~475 °C</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxV-HJALqFR56l2o3tBIlYBrf95Sd6Cq-08hNvXucL2A&s=10" alt="Vênus">
+      </section>
+
+      <section class="card" id="terra">
+        <h2>Terra</h2>
+        <p><strong>A Terra</strong> é um dos planetas que fazem parte do Sistema Solar e é o terceiro planeta mais próximo do Sol. A sua formação ocorreu há bilhões de anos, assim como a existência de vida aqui. Algumas teorias explicam sua origem, como a teoria da nebulosa solar. A Terra é considerada um planeta telúrico e possui sua estrutura interna dividida em: crosta terrestre, manto e núcleo. Além da estrutura interna, há também a externa que corresponde à litosfera, hidrosfera, biosfera e atmosfera, que são o que oferecem as condições favoráveis para a existência de vida aqui.</p>
+        <div class="tags-info">
+          <span>Posição: 3º a partir do Sol</span>
+          <span>Satélite natural: 1 (Lua)</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuYOLcAbO1PfKNOV1t0k9f3GKK9le-VCMQ_GgHNy0DOw&s=10" alt="Terra">
+      </section>
+
+      <section class="card" id="marte">
+        <h2>Marte</h2>
+        <p><strong>Marte</strong> é um planeta rochoso do Sistema Solar. É o quarto a partir do Sol, estando localizado a uma distância de pouco mais de 227 milhões de quilômetros desse astro. O planeta Marte completa uma volta ao redor do próprio eixo em 24 horas e 37 minutos, ao passo que o movimento de translação demora 687 dias. Trata-se de um planeta terroso com uma fina atmosfera composta predominantemente por dióxido de carbono. Dispõe de duas luas: Fobos e Deimos.</p>
+        <div class="tags-info">
+          <span>Posição: 4º a partir do Sol</span>
+          <span>Luas: 2 (Fobos e Deimos)</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjhN3LcrHGD_pPjDvTZrAzkcUL70z3proXLzT_OB1XMg&s=10" alt="Marte">
+      </section>
+
+      <section class="card" id="jupiter">
+        <h2>Júpiter</h2>
+        <p><strong>Júpiter</strong> é o maior planeta do Sistema Solar, estando situado entre Marte e Saturno. Seu tamanho rende-lhe dezenas de satélites naturais orbitando ao seu redor. Durante a noite, esse planeta pode ser visto a olho nu, sendo um dos astros mais brilhantes do céu noturno.</p>
+        <div class="tags-info">
+          <span>Posição: 5º a partir do Sol</span>
+          <span>Classificação: Gigante gasoso</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0uXC63rjG1QTRVbOllgsj1t3ZrykLnpuMRoU9FSLd4Q&s=10" alt="Júpiter">
+      </section>
+
+      <section class="card" id="saturno">
+        <h2>Saturno</h2>
+        <p><strong>Saturno</strong> é o sexto planeta a partir do Sol e é o segundo maior planeta do Sistema Solar, ficando atrás apenas de Júpiter. Suas dimensões são cerca de 9 vezes maiores que as da Terra. Devido à sua composição, é conhecido também como gigante gasoso e destaca-se pela beleza do sistema de anéis que o circunda, os quais são formados a partir de fragmentos de rocha e gelo. Por meio das missões de exploração, como a Cassini, descobriu-se que Titã, o maior desses satélites naturais, tem características atmosféricas marcantes.</p>
+        <div class="tags-info">
+          <span>Posição: 6º a partir do Sol</span>
+          <span>Destaque: Sistema de anéis e Titã</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtykc5OnPRIZc6SaiaBMoNEveFm-YfPYJLL6AlsAgMqQ&s=10" alt="Saturno">
+      </section>
+
+      <section class="card" id="urano">
+        <h2>Urano</h2>
+        <p><strong>Urano</strong> é o terceiro maior do Sistema Solar e está posicionado na sétima órbita a partir do Sol. Formado principalmente por gases e fluidos gelados, Urano não possui uma superfície sólida como a Terra. Sua estrutura é composta, ainda, por sistemas de anéis que orbitam ao seu redor, os quais são menos brilhantes do que os de Saturno, além de dezenas de luas conhecidas e um eixo de rotação fortemente inclinado.</p>
+        <div class="tags-info">
+          <span>Posição: 7º a partir do Sol</span>
+          <span>Classificação: Gigante de gelo</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeSeqbZTRXW2Y8NL8vCuJjhq8N36tlUG5aqhZ7lzke1A&s=10" alt="Urano">
+      </section>
+
+      <section class="card" id="netuno">
+        <h2>Netuno</h2>
+        <p><strong>Netuno</strong> é um planeta pertencente ao Sistema Solar. Trata-se do oitavo mais distante do Sol, o que confere a ele temperaturas muito baixas, em torno de -200 °C. O planeta Netuno é classificado como um gigante de gelo em função de sua composição, que é feita por gases como hidrogênio, hélio, metano e amônia, e da ausência de uma superfície sólida. Netuno foi descoberto em 1846 e, desde então, foi muito estudado por astrônomos de todo o mundo.</p>
+        <div class="tags-info">
+          <span>Posição: 8º a partir do Sol</span>
+          <span>Temperatura: ~ -200 °C</span>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMwdxKGzjAuWTxT1GGyehCswJINA3k0yilnE9HvRDM2Q&s=10" alt="Netuno">
+      </section>
+    </section>
+
+    <!-- ==========================================
+         ABA 3: LUAS
+         ========================================== -->
+    <section id="aba-luas" class="conteudo-aba">
+      <section class="card" id="ganimedes">
+        <h2>Ganimedes</h2>
+        <p><strong>Ganimedes</strong> é a maior lua de Júpiter e também a maior lua de todo o Sistema Solar. É maior que Mercúrio e que o planeta anão Plutão, e apenas um pouco menor que Marte. A lua provavelmente tem um oceano salgado sob sua superfície gelada, tornando-a um alvo de grande interesse científico.</p>
+        <p>Ganimedes é o foco principal da missão exploradora de luas geladas de Júpiter (JUICE) da Agência Espacial Europeia (ESA), lançada em abril de 2023.</p>
+        <img src="data:image/webp;base64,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" alt="Ganimedes">
+      </section>
+
+      <section class="card" id="tita">
+        <h2>Titã</h2>
+        <p><strong>Titã</strong> é a maior lua de Saturno, destacando-se por suas características físicas e atmosféricas. Possui uma densa atmosfera (composta majoritariamente por nitrogênio e traços de metano), um ciclo ativo com lagos e mares de hidrocarbonetos e uma estrutura interna que pode abrigar um oceano subterrâneo.</p>
+        <img src="data:image/webp;base64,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" alt="Titã">
+      </section>
+
+      <section class="card" id="calisto">
+        <h2>Calisto</h2>
+        <p><strong>Calisto</strong> é a lua mais externa entre os satélites galileanos de Júpiter e apresenta uma superfície antiga e bastante craterizada. Estudos indicam que sob sua crosta congelada podem existir camadas com indícios de água ou oceano subterrâneo.</p>
+        <img src="https://th.bing.com/th/id/OIP.u5ksup84k-uzMzLwE1dlfQHaEK?w=274&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Calisto">
+      </section>
+
+      <section class="card" id="io">
+        <h2>Io</h2>
+        <p><strong>Io</strong> é o corpo celeste geologicamente mais vulcânico conhecido no Sistema Solar. Puxada gravitacionalmente por Júpiter e outras luas vizinhas, sua superfície sofre intenso aquecimento interno e erupções constantes.</p>
+        <img src="data:image/webp;base64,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" alt="Io">
+      </section>
+
+      <section class="card" id="lua">
+        <h2>Lua da Terra</h2>
+        <p>A <strong>Lua</strong> é o único satélite natural da Terra e o quinto maior do Sistema Solar. Ela se formou há aproximadamente 4,5 bilhões de anos, a partir do impacto de um grande corpo celeste com o planeta, e desde então realiza sua órbita ao redor dele. A forma como a luz solar incide sobre sua superfície e como a enxergamos da Terra produz as diferentes fases da Lua, além de influenciar as marés e os eclipses.</p>
+        <img src="https://th.bing.com/th/id/OIP.NxC7ybQkExNGSNysf_ou5AHaE8?w=202&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Lua da Terra">
+      </section>
+
+      <section class="card" id="europa">
+        <h2>Europa</h2>
+        <p><strong>Europa</strong>, uma das principais luas de Júpiter, desperta grande interesse na astronomia por abrigar um vasto oceano subterrâneo sob uma camada externa de gelo. Pesquisas continuam investigando a composição química e as condições internas dessa lua.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4msIC-amKkbaRzUJAsn1XhWdV0JMe8ANvrKR-LHgzw&s=10" alt="Europa">
+      </section>
+
+      <section class="card" id="tritao">
+        <h2>Tritão</h2>
+        <p><strong>Tritão</strong> é a maior lua de Netuno e destaca-se entre os satélites naturais do oitavo planeta por possuir órbita retrógrada (em sentido oposto à rotação de Netuno) e uma superfície jovem com atividade geológica.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNVToCDvNXp_Tw5yWQWC7U9gE98aLJ_r1Z3SRBfSYQLQ&s=10" alt="Tritão">
+      </section>
+    </section>
+
+    <!-- ==========================================
+         ABA 4: ESTRELAS (INCLUINDO AS TRÊS MARIAS)
+         ========================================== -->
+    <section id="aba-estrelas" class="conteudo-aba">
+      <section class="card" id="tres-marias">
+        <h2>As Três Marias (Cinturão de Órion)</h2>
+        <p>As <strong>Três Marias</strong> formam um alinhamento famoso de três estrelas supergigantes azuis no centro da constelação de Órion, muito fácil de identificar no céu noturno tanto no hemisfério sul quanto no hemisfério norte.</p>
+        <ul class="lista-destaque">
+          <li><strong>Mintaka (Delta Orionis):</strong> A estrela mais a oeste do alinhamento na visão tradicional do céu; faz parte de um sistema estelar múltiplo.</li>
+          <li><strong>Alnilam (Epsilon Orionis):</strong> A estrela central das Três Marias, uma supergigante azul-branca extremamente luminosa e distante.</li>
+          <li><strong>Alnitak (Zeta Orionis):</strong> A estrela mais a leste do trio, localizada próxima à famosa Nebulosa da Chama e à Nebulosa Cabeça de Cavalo.</li>
+        </ul>
+        <p>Na cultura popular brasileira, o nome "Três Marias" é tradicional, enquanto na astronomia elas compõem o chamado <strong>Cinturão de Órion</strong>.</p>
+        <canvas id="canvas-tres-marias" class="ilustracao-canvas" width="560" height="220"></canvas>
+      </section>
+
+      <section class="card">
+        <h2>O que é uma Estrela e Como Ela Funciona?</h2>
+        <p>Uma estrela é uma esfera luminosa de plasma mantida coesa pela própria gravidade. Em seu núcleo, pressões e temperaturas altíssimas permitem a <strong>fusão nuclear</strong>, transformando hidrogênio em hélio e liberando energia que viaja pelo espaço na forma de luz e calor.</p>
+      </section>
+
+      <section class="card">
+        <h2>Tipos de Estrelas e Ciclo de Vida</h2>
+        <p>As estrelas variam bastante em massa, cor e temperatura. Estrelas mais quentes tendem a brilhar em tons azulados ou brancos, enquanto estrelas mais frias apresentam coloração alaranjada ou avermelhada.</p>
+        <ul class="lista-destaque">
+          <li><strong>Anãs Vermelhas:</strong> Estrelas pequenas e de baixa temperatura, mas que queimam combustível lentamente e vivem por dezenas ou centenas de bilhões de anos.</li>
+          <li><strong>Estrelas da Sequência Principal (como o Sol):</strong> Estrelas em equilíbrio estável fundindo hidrogênio em hélio.</li>
+          <li><strong>Gigantes e Supergigantes:</strong> Estrelas massivas ou em estágios avançados de evolução, muito maiores e mais luminosas que o Sol.</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ==========================================
+         ABA 5: FENÔMENOS & COSMOS
+         ========================================== -->
+    <section id="aba-fenomenos" class="conteudo-aba">
+      <section class="card">
+        <h2>Buracos Negros</h2>
+        <p>Um <strong>buraco negro</strong> é uma região do espaço onde a gravidade é tão intensa que nada — nem mesmo a luz — consegue escapar após ultrapassar o <strong>horizonte de eventos</strong>. Eles podem se formar a partir do colapso de estrelas muito massivas ou existir no centro de galáxias.</p>
+      </section>
+
+      <section class="card">
+        <h2>Nebulosas e Berçários Estelares</h2>
+        <p><strong>Nebulosas</strong> são grandes nuvens de gás (principalmente hidrogênio e hélio) e poeira cósmica. Algumas são regiões onde novas estrelas nascem (berçários estelares), enquanto outras são restos de estrelas que expeliram suas camadas externas ou explodiram.</p>
+      </section>
+
+      <section class="card">
+        <h2>Galáxias e Exoplanetas</h2>
+        <p><strong>Galáxias</strong> reúnem bilhões ou trilhões de estrelas, gás, poeira e matéria escura ligados pela gravidade; o Sistema Solar fica na <strong>Via Láctea</strong>. Já os <strong>exoplanetas</strong> são planetas que orbitam outras estrelas fora do Sistema Solar.</p>
+      </section>
+
+      <section class="card">
+        <h2>Supernovas e Expansão do Universo</h2>
+        <p>Uma <strong>supernova</strong> é uma explosão estelar extremamente energética que ocorre no fim da vida de certas estrelas, espalhando elementos pesados pelo espaço. Em escala ainda maior, observações astronômicas mostram que o universo está em expansão acelerada.</p>
+      </section>
+    </section>
+
+    <!-- ==========================================
+         ABA 6: EXPLORAÇÃO ESPACIAL
+         ========================================== -->
+    <section id="aba-exploracao" class="conteudo-aba">
+      <section class="card">
+        <h2>Voos Tripulados e Estações Espaciais</h2>
+        <p>Entre os marcos históricos da exploração humana estão as missões <strong>Apollo</strong>, que levaram astronautas à Lua entre 1969 e 1972, e a operação contínua da <strong>Estação Espacial Internacional (ISS)</strong> em órbita baixa da Terra, dedicada à pesquisa científica.</p>
+      </section>
+
+      <section class="card">
+        <h2>Telescópios Espaciais</h2>
+        <p>Telescópios em órbita evitam a distorção da atmosfera terrestre. O <strong>Hubble</strong> revolucionou a observação do cosmos em luz visível e ultravioleta, enquanto o <strong>James Webb</strong> observa principalmente no infravermelho, permitindo estudar formação de estrelas e galáxias distantes.</p>
+      </section>
+
+      <section class="card">
+        <h2>Sondas Interplanetárias e Rovers</h2>
+        <p>As sondas <strong>Voyager 1 e 2</strong> viajaram pelos planetas gigantes e alcançaram o espaço interestelar. Em Marte, robôs móveis (rovers) analisam rochas, solo e sinais de ambientes passados.</p>
+      </section>
+    </section>
+
+    <!-- ==========================================
+         ABA 7: REFERÊNCIAS
+         ========================================== -->
+    <section id="aba-referencias" class="conteudo-aba">
+      <section class="card">
+        <h2>Referências Utilizadas</h2>
+        <p>As informações apresentadas neste site baseiam-se em materiais educacionais e instituições de referência em astronomia e ciências espaciais:</p>
+        <ul class="lista-referencias">
+          <li><strong>NASA (National Aeronautics and Space Administration):</strong> Guias e fichas técnicas sobre o Sol, planetas, luas, estrelas e exploração espacial.</li>
+          <li><strong>ESA (European Space Agency):</strong> Informações sobre missões espaciais, incluindo a missão JUICE voltada às luas geladas de Júpiter.</li>
+          <li><strong>IAU (União Astronômica Internacional):</strong> Classificação de planetas, planetas anões e nomenclatura astronômica.</li>
+          <li><strong>ESO / ALMA (European Southern Observatory / Atacama Large Millimeter/submillimeter Array):</strong> Pesquisas observacionais sobre corpos celestes do Sistema Solar.</li>
+          <li><strong>Materiais Didáticos de Astronomia e Geografia:</strong> Conteúdos introdutórios sobre estrutura planetária, fases da Lua, constelações e fenômenos cósmicos.</li>
+        </ul>
+      </section>
+    </section>
+
+  </div>
+
+  <!-- Botão Flutuante para Voltar ao Topo -->
+  <button id="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
