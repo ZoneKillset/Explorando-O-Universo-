@@ -1,0 +1,325 @@
+/* ==========================================
+   CONFIGURAÇÃO GLOBAL DA PÁGINA
+   ========================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #05050a;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* ==========================================
+   CANVAS DE ESTRELAS ANIMADAS (FUNDO FIXO)
+   ========================================== */
+
+#canvas-estrelas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ==========================================
+   FUNDO ESPACIAL GERAL
+   ========================================== */
+
+.espaco {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  z-index: 10;
+  padding: 20px 0 60px;
+
+  background: radial-gradient(
+    circle at 50% 20%,
+    rgba(21, 21, 56, 0.6) 0%,
+    rgba(8, 8, 18, 0.8) 60%,
+    rgba(2, 2, 5, 0.95) 100%
+  );
+}
+
+/* ==========================================
+   CABEÇALHO E NAVEGAÇÃO POR ABAS
+   ========================================== */
+
+.topo {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+h1 {
+  color: #00ffee;
+  text-shadow: 0 0 12px rgba(0, 255, 238, 0.6);
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  font-size: 2.2rem;
+}
+
+.subtitulo {
+  color: #d8b4fe;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+
+.nav-abas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.aba-btn {
+  background: rgba(10, 15, 30, 0.85);
+  color: #d8b4fe;
+  border: 1px solid rgba(0, 255, 238, 0.35);
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.aba-btn:hover {
+  color: #ffffff;
+  border-color: #00ffee;
+  box-shadow: 0 0 12px rgba(0, 255, 238, 0.35);
+  transform: translateY(-2px);
+}
+
+.aba-btn.ativa {
+  background: rgba(0, 255, 238, 0.16);
+  color: #00ffee;
+  border-color: #00ffee;
+  box-shadow: 0 0 16px rgba(0, 255, 238, 0.45);
+}
+
+/* Controle de exibição das abas */
+.conteudo-aba {
+  display: none;
+}
+
+.conteudo-aba.ativa {
+  display: block;
+}
+
+/* ==========================================
+   ESTILIZAÇÃO DOS ELEMENTOS DO SITE
+   ========================================== */
+
+h2 {
+  color: #d8b4fe;
+  text-shadow: 0 0 10px rgba(191, 90, 242, 0.6);
+  text-align: center;
+}
+
+h3 {
+  color: #00ffee;
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.card h2 {
+  text-align: left;
+  margin-top: 0;
+}
+
+li {
+  color: #d8b4fe;
+  margin: 6px 0;
+}
+
+a {
+  text-decoration: none;
+  color: #00ffee;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00ffee;
+}
+
+p {
+  color: whitesmoke;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   ESTILIZAÇÃO DOS CARDS
+   ========================================== */
+
+.card {
+  background: rgba(10, 15, 30, 0.85);
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 255, 238, 0.4);
+  box-shadow:
+    0 0 20px rgba(0, 255, 238, 0.15),
+    0 8px 32px rgba(0, 0, 0, 0.8);
+
+  max-width: 600px;
+  margin: 26px auto;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  position: relative;
+  z-index: 20;
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  border-color: #00ffee;
+  box-shadow:
+    0 0 30px rgba(0, 255, 238, 0.4),
+    0 12px 40px rgba(0, 0, 0, 0.9);
+  transform: translateY(-4px);
+}
+
+/* ==========================================
+   ELEMENTOS INTERNOS DOS CARDS
+   ========================================== */
+
+.grade-atalhos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.atalho-box {
+  background: rgba(5, 8, 18, 0.65);
+  border: 1px solid rgba(216, 180, 254, 0.25);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.atalho-box ol,
+.atalho-box ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.lista-destaque,
+.lista-referencias {
+  padding-left: 20px;
+  margin: 12px 0 0;
+}
+
+.lista-referencias li {
+  color: whitesmoke;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.tags-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tags-info span {
+  font-size: 0.82rem;
+  color: #00ffee;
+  background: rgba(0, 255, 238, 0.08);
+  border: 1px solid rgba(0, 255, 238, 0.3);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+/* ==========================================
+   IMAGENS E CANVAS ILUSTRATIVO
+   ========================================== */
+
+.card img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  margin-top: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ilustracao-canvas {
+  width: 100%;
+  max-width: 100%;
+  height: 220px;
+  display: block;
+  margin-top: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 255, 238, 0.3);
+  background: rgba(4, 7, 16, 0.9);
+}
+
+/* ==========================================
+   BOTÃO VOLTAR AO TOPO
+   ========================================== */
+
+#btn-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 30;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #00ffee;
+  background: rgba(10, 15, 30, 0.9);
+  color: #00ffee;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 0 14px rgba(0, 255, 238, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#btn-topo:hover {
+  background: rgba(0, 255, 238, 0.2);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   RESPONSIVIDADE PARA CELULAR
+   ========================================== */
+
+@media (max-width: 650px) {
+  .card {
+    width: calc(100% - 40px);
+    box-sizing: border-box;
+    padding: 18px;
+  }
+
+  .card img {
+    height: 220px;
+  }
+
+  .grade-atalhos {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
